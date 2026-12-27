@@ -1,0 +1,31 @@
+# PyTorch with CUDA is pre-installed on Google Colab and GPU servers; install manually if absent:
+#   pip install torch>=2.1.0 torchvision>=0.16.0
+
+# Core deep learning & scientific computing
+timm>=1.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+pyarrow>=14.0.0
+safetensors>=0.4.0
+
+# Baseline & notebook utilities
+yacs>=0.1.8
+einops>=0.7.0
+fvcore>=0.1.5
+iopath>=0.1.10
+nbformat>=5.9.0
+huggingface-hub>=0.23.0
+hf-transfer>=0.1.6
+
+# Optional: Gen-C learned diffusion / inpainting benchmarks
+# Note: simple-lama-inpainting pins an outdated Pillow on Python 3.11+/3.13; install separately via:
+#   pip install --no-deps simple-lama-inpainting
+diffusers>=0.28.0
+transformers>=4.41.0
+accelerate>=0.30.0
+
+# Optional: External chest X-ray corpora (NIH ChestX-ray14 / RSNA DICOM)
+datasets>=2.19.0
+pydicom>=2.4.0

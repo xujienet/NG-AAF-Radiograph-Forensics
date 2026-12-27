@@ -1,0 +1,50 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model checkpoints & large binary artifacts
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# Datasets, generated images & large evaluation archives
+data/*
+!data/provenance_test.json
+benchmarks/
+baselines/
+ckpts_r1/
+legacy_ckpts/
+results_r1/
+eval_assets/
+analysis_out/
+*.parquet
+*.dat
+*.npz
+*.npy
+*.dcm
+*.png
+*.jpg
+*.jpeg
+*.jp2
+*.tif
+*.tiff
+
+# Secrets, tokens & OS files
+.env
+*.pem
+*.key
+kaggle.json
+.DS_Store
+Thumbs.db
